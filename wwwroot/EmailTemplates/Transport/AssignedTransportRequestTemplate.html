@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Asignación de Conductor y Vehículo</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f4f4f4;">
+    <table cellpadding="0" cellspacing="0" width="100%" style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
+        <tr>
+            <td style="background-color: #003366; padding: 20px; text-align: center;">
+                <h1 style="color: #ffffff; margin: 0;">Ministerio de Cultura</h1>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 20px;">
+                <h2 style="color: #003366;">Asignación de Conductor y Vehículo</h2>
+                <p style="color: #333333; line-height: 1.6;">
+                    La solicitud de transporte con ID <strong>{{RequestCode}}</strong> del colaborador <strong>{{Name}}</strong> ha sido actualizada.
+                </p>
+
+                <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse; margin-top: 20px; border: 1px solid #ddd;">
+                    <tr>
+                        <td style="background-color: #f7f7f7; padding: 8px; border: 1px solid #ddd;"><strong>Punto de Partida:</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ddd;">{{DeparturePoint}}</td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #f7f7f7; padding: 8px; border: 1px solid #ddd;"><strong>Destino:</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ddd;">{{Destination}}</td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #f7f7f7; padding: 8px; border: 1px solid #ddd;"><strong>Fecha y Hora de Salida:</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ddd;">{{DepartureDateTime}}</td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #f7f7f7; padding: 8px; border: 1px solid #ddd;"><strong>Número de Personas:</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ddd;">{{NumberOfPeople}}</td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #f7f7f7; padding: 8px; border: 1px solid #ddd;"><strong>Teléfono de Contacto:</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ddd;">{{PhoneNumber}}</td>
+                    </tr>
+                </table>
+
+                <h3 style="color: #003366; margin-top: 30px;">Información del Viaje de Ida</h3>
+                <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: 1px solid #ddd;">
+                    <tr>
+                        <td style="background-color: #f7f7f7; padding: 8px; border: 1px solid #ddd;"><strong>Conductor Asignado:</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ddd;">{{DriverName}}</td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #f7f7f7; padding: 8px; border: 1px solid #ddd;"><strong>Número de Flota:</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ddd;">{{DriverPhone}}</td>
+                    </tr>
+                    <tr>
+                        <td style="background-color: #f7f7f7; padding: 8px; border: 1px solid #ddd;"><strong>Vehículo Asignado:</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ddd;">
+                            <strong>{{VehicleBrand}} {{VehicleModel}} </strong><br>
+                            <strong>{{VehicleColor}}</strong><br>
+                            <strong>Placa:</strong> {{VehicleLicensePlate}}<br>
+                            <strong>Tipo:</strong> {{VehicleType}}
+                        </td>
+                    </tr>
+                </table>
+
+                {{ReturnTripSection}}
+
+                <p style="font-size: 16px; color: #333; margin-top: 20px;">
+                    Si tiene alguna duda o requiere más información, por favor póngase en contacto con el departamento correspondiente vía correo: <a href="mailto:transportacion@cultura.gob.do">transportacion@cultura.gob.do</a>
+                </p>
+
+                <a href="https://adm.cultura.gob.do/" style="display: inline-block; background-color: #003366; color: #ffffff; text-decoration: none; padding: 10px 20px; margin-top: 20px; border-radius: 5px;">Visitar Nuestro Sitio</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: #003366; color: #ffffff; text-align: center; padding: 15px;">
+                <p style="margin: 0;">© {{Year}} Ministerio de Cultura. Todos los derechos reservados.</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de transporte creada</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f4f4f4;">
+    <table cellpadding="0" cellspacing="0" width="100%" style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
+        <tr>
+            <td style="background-color: #003366; padding: 20px; text-align: center;">
+                <h1 style="color: #ffffff; margin: 0;">Ministerio de Cultura</h1>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 20px;">
+                <h2 style="color: #003366;">Se ha creado la solicitud de transporte correctamente</h2>
+                <p style="color: #333333; line-height: 1.6;">
+                    El colaborador {{Name}} ha creado una solicitud de transporte {{RequestCode}} con el siguiente detalle:
+                </p>
+
+                <table width="100%" style="border-collapse: collapse; margin-top: 20px;">
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 8px; text-align: left;"><strong>Punto de Partida:</strong></td>
+                        <td style="border: 1px solid #ddd; padding: 8px;">{{DeparturePoint}}</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 8px; text-align: left;"><strong>Destino:</strong></td>
+                        <td style="border: 1px solid #ddd; padding: 8px;">{{Destination}}</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 8px; text-align: left;"><strong>Fecha y Hora de Salida:</strong></td>
+                        <td style="border: 1px solid #ddd; padding: 8px;">{{DepartureDateTime}}</td>
+                    </tr>
+
+                    {{ReturnTripSection}}
+
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 8px; text-align: left;"><strong>Número de Personas:</strong></td>
+                        <td style="border: 1px solid #ddd; padding: 8px;">{{NumberOfPeople}}</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 8px; text-align: left;"><strong>Teléfono de Contacto:</strong></td>
+                        <td style="border: 1px solid #ddd; padding: 8px;">{{PhoneNumber}}</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Tipo de Viaje:</strong></td>
+                        <td style="border: 1px solid #ddd; padding: 8px;">{{TravelType}}</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 8px;"><strong>Tipo de Ubicación:</strong></td>
+                        <td style="border: 1px solid #ddd; padding: 8px;">{{LocationType}}</td>
+                    </tr>
+                </table>
+
+                <p style="font-size: 16px; color: #333; margin-top: 20px;">
+                    Si tiene alguna duda o requiere más información, por favor póngase en contacto con el departamento correspondiente via correo: transportacion@cultura.gob.do
+                </p>
+                <a href="https://adm.cultura.gob.do/" style="display: inline-block; background-color: #003366; color: #ffffff; text-decoration: none; padding: 10px 20px; margin-top: 20px; border-radius: 5px;">Visitar Nuestro Sitio</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: #003366; color: #ffffff; text-align: center; padding: 15px;">
+                <p style="margin: 0;">© {{Year}} Ministerio de Cultura. Todos los derechos reservados.</p>
+                <p style="margin: 5px 0 0;">Ave. George Washington esq. Pte. Vicini Burgos, Santo Domingo, República Dominicana</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>🚨 Solicitudes Urgentes Sin Asignación</title>
+</head>
+<body style="margin:0; padding:0; font-family: Arial, sans-serif; background-color: #f4f4f4;">
+    <table width="100%"
+           cellpadding="0"
+           cellspacing="0"
+           style="max-width:600px; margin:0 auto; background-color:#ffffff;">
+        <tr>
+            <td style="background-color:#d9534f; padding:20px; text-align:center;">
+                <h1 style="color:#ffffff; margin:0;">🚨 Solicitudes Urgentes</h1>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding:20px;">
+                <p style="font-size:16px; color:#333333; line-height:1.5;">
+                    Las siguientes solicitudes están próximas a su hora de salida y aún no tienen chofer ni vehículo asignados:
+                </p>
+                <div style="max-height:250px; overflow-y:auto; border:1px solid #ddd; margin-top:10px;">
+                    <table width="100%"
+                           cellpadding="0"
+                           cellspacing="0"
+                           style="border-collapse:collapse;">
+                        <thead>
+                            <tr style="background-color:#f7f7f7;">
+                                <th style="padding:8px; border:1px solid #ddd; text-align:left;">Código</th>
+                                <th style="padding:8px; border:1px solid #ddd; text-align:left;">Colaborador</th>
+                                <th style="padding:8px; border:1px solid #ddd; text-align:left;">Origen</th>
+                                <th style="padding:8px; border:1px solid #ddd; text-align:left;">Destino</th>
+                                <th style="padding:8px; border:1px solid #ddd; text-align:left;">Hora de Salida</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {{Rows}}
+                        </tbody>
+                    </table>
+                </div>
+                <p style="font-size:16px; color:#333333; margin-top:20px; line-height:1.5;">
+                    Por favor, asigna con urgencia chofer y vehículo a cada solicitud antes de su hora de salida.
+                </p>
+                Si tiene alguna duda o requiere más información, por favor póngase en contacto con el departamento correspondiente vía correo: <a href="mailto:transportacion@cultura.gob.do">almacen@cultura.gob.do</a>
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color:#d9534f; color:#ffffff; text-align:center; padding:15px;">
+                <p style="margin:0;">© 2025 Ministerio de Cultura</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ministerio de Cultura</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f4f4f4;">
+    <table cellpadding="0" cellspacing="0" width="100%" style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
+        <tr>
+            <td style="background-color: #003366; padding: 20px; text-align: center;">
+                <h1 style="color: #ffffff; margin: 0;">Ministerio de Cultura</h1>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 20px;">
+                <h2 style="color: #003366;">Solicitud Pendiente de Despacho</h2>
+                <p style="color: #333333; line-height: 1.6;">
+                    La solicitud <strong>{{RequestCode}}</strong> correspondiente al colaborador  <strong>{{Name}}</strong> ha sido modificada por el Almacenista y se encuentra ahora <strong>pendiente de despacho</strong>.
+                <p style="color: #333333; line-height: 1.6;">
+                    <strong>Comentario:</strong><br>
+                    {{Comment}}
+                </p>
+
+                <h3 style="color: #003366; margin-top: 20px;"> Artículos Modificados</h3>
+                <table width="100%" style="border-collapse: collapse; margin-top: 10px;">
+                    <thead>
+                        <tr>
+                            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Artículo</th>
+                            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Cantidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {{ModifiedArticles}}
+                    </tbody>
+                </table>
+                <p style="font-size: 16px; color: #333; margin-top: 20px;">
+                    Si tiene alguna duda o requiere más información, por favor póngase en contacto con el departamento correspondiente vía correo: <a href="mailto:almacen@cultura.gob.do">almacen@cultura.gob.do</a>
+                </p>
+                <a href="https://adm.cultura.gob.do/" style="display: inline-block; background-color: #003366; color: #ffffff; text-decoration: none; padding: 10px 20px; margin-top: 20px; border-radius: 5px;">Visitar Nuestro Sitio</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: #003366; color: #ffffff; text-align: center; padding: 15px;">
+                <p style="margin: 0;">© {{Year}} Ministerio de Cultura. Todos los derechos reservados.
+                </p>
+                <p style="margin: 5px 0 0;">Ave. George Washington esq. Pte. Vicini Burgos, Santo Domingo, República Dominicana</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
